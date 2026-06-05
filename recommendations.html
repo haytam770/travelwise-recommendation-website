@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recommendations | TravelWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">TravelWise</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a class="active" href="recommendations.html">Recommendations</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="auth.html">Sign In</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button">Dark</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="container page-title">
+      <p class="eyebrow">Travel Finder</p>
+      <h1>Find Your Ideal Destination</h1>
+      <p>Tell us your travel preferences and we'll suggest destinations that match your interests, budget, and travel style.</p>
+    </section>
+
+    <section class="container">
+      <form id="quizForm" class="quiz-panel">
+        <label>Destination category
+          <select name="category" required>
+            <option value="Beach">Beach</option>
+            <option value="City">City</option>
+            <option value="Culture">Culture</option>
+           
+          </select>
+        </label>
+        <label>Budget level
+          <select name="budget" required>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+          </select>
+        </label>
+        <label>Travel style
+          <select name="style" required>
+            <option value="Relaxation">Relaxation</option>
+            <option value="Culture">Culture</option>
+            <option value="City Break">City Break</option>
+          </select>
+        </label>
+        <button class="btn primary" type="submit">Find Destinations</button>
+      </form>
+    </section>
+
+    <section class="section container">
+      <h2 class="results-title">Recommended Destinations</h2>
+      <div id="recommendationResults" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TravelWise. All Rights Reserved.</p>
+      <p>Helping travelers discover memorable destinations around the world.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

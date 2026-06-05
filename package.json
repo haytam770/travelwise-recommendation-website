@@ -1,0 +1,14 @@
+{
+  "name": "travelwise-tourism-website",
+  "version": "1.0.0",
+  "description": "TravelWise tourism recommendation website with Express JSON account storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.18.3",
+    "express-session": "^1.18.0"
+  }
+}

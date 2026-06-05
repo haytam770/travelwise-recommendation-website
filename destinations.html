@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | TravelWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">TravelWise</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="destinations.html">Destinations</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="auth.html">Sign In</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button">Dark</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="container page-title">
+      <p class="eyebrow">Explore</p>
+      <h1>Destinations</h1>
+      <p>Search and filter realistic destination options by category, budget, and rating.</p>
+    </section>
+
+    <section class="container filter-panel">
+      <input id="searchInput" type="search" placeholder="Search by destination or country">
+      <select id="categoryFilter">
+        <option value="all">All categories</option>
+        <option value="Beach">Beach</option>
+        <option value="City">City</option>
+        <option value="Culture">Culture</option>
+        
+      </select>
+      <select id="budgetFilter">
+        <option value="all">All budgets</option>
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+      <select id="ratingFilter">
+        <option value="0">Any rating</option>
+        <option value="4.5">4.5+ stars</option>
+        <option value="4.7">4.7+ stars</option>
+        <option value="4.8">4.8+ stars</option>
+      </select>
+    </section>
+
+    <section class="section container">
+      <div id="destinationResults" class="card-grid"></div>
+      <p id="noResults" class="empty-state hidden">No destinations match your filters.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TravelWise. All Rights Reserved.</p>
+      <p>Helping travelers discover memorable destinations around the world.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

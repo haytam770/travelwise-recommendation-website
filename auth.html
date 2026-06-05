@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In | TravelWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">TravelWise</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a class="active" href="auth.html">Sign In</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button">Dark</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="container page-title">
+      <p class="eyebrow">Account access</p>
+      <h1>Sign In / Sign Up</h1>
+      <p>Create an account, sign in, and keep your saved destinations connected to your profile.</p>
+    </section>
+
+    <section id="accountDashboard" class="section container account-dashboard-layout hidden"></section>
+
+    <section id="authForms" class="section container auth-layout">
+      <article class="auth-card">
+        <h2>Create account</h2>
+        <form id="signUpForm" class="form" novalidate>
+          <label>Full name
+            <input id="fullName" type="text" placeholder="Amina Benali" required>
+          </label>
+          <label>Email
+            <input id="signUpEmail" type="email" placeholder="name123@gmail.com" required>
+          </label>
+          <label>Password
+            <input id="signUpPassword" type="password" placeholder="Example@123" required>
+          </label>
+          <label>Confirm password
+            <input id="confirmPassword" type="password" placeholder="Repeat password" required>
+          </label>
+          <button class="btn primary" type="submit">Sign Up</button>
+          <p id="signUpMessage" class="message"></p>
+        </form>
+      </article>
+
+      <article class="auth-card">
+        <h2>Sign in</h2>
+        <form id="signInForm" class="form" novalidate>
+          <label>Email
+            <input id="signInEmail" type="email" placeholder="name123@gmail.com" required>
+          </label>
+          <label>Password
+            <input id="signInPassword" type="password" placeholder="Your password" required>
+          </label>
+          <button class="btn primary" type="submit">Sign In</button>
+          <p id="signInMessage" class="message"></p>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TravelWise. All Rights Reserved.</p>
+      <p>Helping travelers discover memorable destinations around the world.</p>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

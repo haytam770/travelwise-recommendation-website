@@ -1,0 +1,70 @@
+[
+  {
+    "id": "02bdc4ab-e2d7-4018-a7bc-a05c900b18b8",
+    "fullName": "Haytam Backend",
+    "email": "haytam20260605182854@gmail.com",
+    "password": "$2b$10$ifay3.N1YE0CBfyTfPO50O3Du2c7/W6JN688emgcPkRb3GlaJs6H.",
+    "savedPlaces": [
+      "paris",
+      "bali"
+    ]
+  },
+  {
+    "id": "3465bff7-9354-4734-b595-18600dd55110",
+    "fullName": "Emma Security",
+    "email": "emma20260605185245@gmail.com",
+    "password": "$2b$10$4xFW6cJlak1xfLn35QIXDu3f37GJEIbRDkSNcw1fF1hssUsMeT/Gy",
+    "savedPlaces": [
+      "rome"
+    ]
+  },
+  {
+    "id": "489dde48-27d5-4997-8407-6ff398c77f96",
+    "fullName": "BOUKSIM HAYTAM",
+    "email": "haytam123@gmail.com",
+    "password": "$2b$10$YuSVnYyB1Wws4cEF80zMIuqTn5ddHN.nui4ammxs0kmZimO4pI8VG",
+    "savedPlaces": [
+      "kyoto",
+      "dubai",
+      "new-york",
+      "barcelona",
+      "santorini",
+      "istanbul",
+      "paris",
+      "lisbon",
+      "marrakech"
+    ]
+  },
+  {
+    "id": "fab456cf-e1e5-4de5-a435-d60b8e071418",
+    "fullName": "Mohamed Test",
+    "email": "mohamed20260605215201@gmail.com",
+    "password": "$2b$10$oldbASpBtoGbmvlqhVEOw.cHyhNa8GXkEhKP8dkMXIcmuvb4Qac2u",
+    "savedPlaces": []
+  },
+  {
+    "id": "4f0993cc-d891-4a95-9f4e-f64a924324d3",
+    "fullName": "Sarah Persist",
+    "email": "sarah20260605215233@gmail.com",
+    "password": "$2b$10$PKJ2IT5emLFbGZPt9lxQpunQhvJcKoSLN.gLjQEe7LiJiGu9FosbS",
+    "savedPlaces": [
+      "bali"
+    ]
+  },
+  {
+    "id": "6e40a69f-a9db-46aa-a219-23cd1b577039",
+    "fullName": "Emma Polish",
+    "email": "emma20260605221845@gmail.com",
+    "password": "$2b$10$sF6idP4F4bsU1VNl2Qs1k.drtH9nDXK2iNw9AKObfsF6DqGZHBhLO",
+    "savedPlaces": []
+  },
+  {
+    "id": "5deede4b-c991-402a-8765-0195c455ee45",
+    "fullName": "John Smith",
+    "email": "johnsmith20260605221920@gmail.com",
+    "password": "$2b$10$sjB.ZSB.HnaAESsI.mk80uB2wykpJgOsoEGbHe7bSP62cQtDdixVy",
+    "savedPlaces": [
+      "paris"
+    ]
+  }
+]

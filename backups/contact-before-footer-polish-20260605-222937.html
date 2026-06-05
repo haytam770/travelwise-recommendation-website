@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | TravelWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">TravelWise</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a href="planner.html">Trip Planner</a></li>
+        <li><a href="auth.html">Sign In</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button">Dark</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="contact-hero">
+      <div class="container contact-hero-inner">
+        <p class="eyebrow">Travel support</p>
+        <h1>Contact Us</h1>
+        <p>Have questions about destinations, travel planning, or recommendations? We're here to help you discover your next unforgettable journey.</p>
+      </div>
+    </section>
+
+    <section class="section container contact-overview">
+      <article class="contact-block about-card">
+        <p class="eyebrow">About TravelWise</p>
+        <h2>Travel ideas matched to the way you explore</h2>
+        <p>TravelWise is a travel recommendation platform designed to help travelers discover destinations that match their interests, budget, and travel style. Whether you're looking for beaches, cultural experiences, city breaks, or relaxing coastal stays, TravelWise helps you explore options and plan memorable trips.</p>
+      </article>
+
+      <aside class="contact-block contact-info-card">
+        <p class="eyebrow">Contact information</p>
+        <h2>Reach our team</h2>
+        <ul class="contact-info-list">
+          <li><span>Email</span><a href="mailto:support@travelwise.com">support@travelwise.com</a></li>
+          <li><span>Phone</span><strong>+1 (800) 555-8747</strong></li>
+          <li><span>Support</span><strong>24/7 Online Assistance</strong></li>
+          <li><span>Service Area</span><strong>Worldwide</strong></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="section soft-band">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Why choose TravelWise?</p>
+            <h2>Built for practical trip discovery</h2>
+          </div>
+        </div>
+        <div class="why-grid">
+          <article>Personalized destination recommendations</article>
+          <article>Easy destination comparison</article>
+          <article>Budget-friendly travel discovery</article>
+          <article>Simple trip planning tools</article>
+          <article>Curated travel inspiration</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container contact-form-section">
+      <article class="contact-block">
+        <p class="eyebrow">Message us</p>
+        <h2>Send a message</h2>
+        <form id="contactForm" class="form" novalidate>
+          <label>Name
+            <input id="contactName" type="text" placeholder="Your name" required>
+          </label>
+          <label>Email
+            <input id="contactEmail" type="email" placeholder="haytam123@gmail.com" required>
+          </label>
+          <label>Message
+            <textarea id="contactMessage" placeholder="Tell us what kind of trip you are planning." required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send Message</button>
+          <p id="contactStatus" class="message"></p>
+        </form>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 TravelWise.</p></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

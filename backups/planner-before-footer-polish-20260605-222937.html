@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner | TravelWise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="logo" href="index.html">TravelWise</a>
+      <button class="menu-toggle" aria-label="Open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a class="active" href="planner.html">Trip Planner</a></li>
+        <li><a href="auth.html">Sign In</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" type="button">Dark</button>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="container page-title">
+      <p class="eyebrow">Save ideas</p>
+      <h1>Trip Planner</h1>
+      <p>Add destinations to your saved list and keep each trip plan connected to your account.</p>
+    </section>
+
+    <section class="section container planner-page-layout">
+      <aside id="plannerAccountPanel" class="account-panel"></aside>
+      <div class="planner-content">
+        <section class="planner-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Browse</p>
+              <h2>Available places</h2>
+            </div>
+          </div>
+          <div id="plannerOptions" class="card-grid"></div>
+        </section>
+
+        <section class="planner-section saved-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Your trip</p>
+              <h2>Saved places</h2>
+            </div>
+          </div>
+          <div id="savedPlaces" class="saved-list saved-card-grid"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><p>© 2026 TravelWise.</p></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
