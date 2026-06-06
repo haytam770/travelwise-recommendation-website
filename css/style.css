@@ -202,6 +202,30 @@ textarea {
   flex-wrap: wrap;
 }
 
+.confirm-dialog .confirm-actions .btn.secondary.confirm-cancel {
+  background: #475569;
+  border-color: #475569;
+  color: #ffffff;
+}
+
+.confirm-dialog .confirm-actions .btn.secondary.confirm-cancel:hover {
+  background: #334155;
+  border-color: #334155;
+  color: #ffffff;
+}
+
+.confirm-dialog .confirm-actions .btn.danger.confirm-ok {
+  background: #16a34a;
+  border-color: #16a34a;
+  color: #ffffff;
+}
+
+.confirm-dialog .confirm-actions .btn.danger.confirm-ok:hover {
+  background: #15803d;
+  border-color: #15803d;
+  color: #ffffff;
+}
+
 .hero {
   min-height: 620px;
   display: flex;
@@ -293,16 +317,21 @@ textarea {
   border-color: #dc2626;
 }
 
+.btn.secondary.account-logout,
+.btn.account-logout,
 .account-logout {
-  border-color: #000000;
+  border: none;
   color: #ffffff;
-  background: #000000;
+  background: #991b1b;
+  transition: all 0.2s ease;
 }
 
+.btn.secondary.account-logout:hover,
+.btn.account-logout:hover,
 .account-logout:hover {
   background: #dc2626;
-  border-color: #dc2626;
   color: #ffffff;
+  transform: translateY(-2px);
 }
 
 .btn.saved,
@@ -782,16 +811,27 @@ textarea {
   color: #111111;
   font-size: clamp(1.32rem, 2.4vw, 1.65rem);
   font-weight: 900;
-  overflow-wrap: anywhere;
+  overflow-wrap: normal;
+}
+
+.account-stat-grid strong {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .account-panel .meta,
 .account-dashboard-card .meta,
 .global-account-panel .meta {
   color: #111111;
-  font-size: clamp(1.05rem, 2vw, 1.28rem);
+  font-size: clamp(0.92rem, 1.45vw, 1.05rem);
   font-weight: 900;
-  overflow-wrap: anywhere;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overflow-wrap: normal;
+  white-space: nowrap;
 }
 
 .account-actions {
@@ -1014,6 +1054,19 @@ body.dark .btn.secondary:hover {
   background: #243244;
 }
 
+body.dark .hero-actions .btn.secondary {
+  background: #f59e0b;
+  border-color: #f59e0b;
+  color: #111827;
+}
+
+body.dark .hero-actions .btn.secondary:hover {
+  background: #d97706;
+  border-color: #d97706;
+  color: #111827;
+  transform: translateY(-2px);
+}
+
 @media (max-width: 900px) {
   .menu-toggle { display: inline-flex; }
 
@@ -1211,6 +1264,14 @@ body.dark .form label {
   color: #17211b;
 }
 
+body.dark form.quiz-panel label,
+body.dark .quiz-panel > label,
+body.dark .quiz-panel label {
+  color: #111827;
+  font-weight: 700;
+  opacity: 1;
+}
+
 body.dark .destination-card p,
 body.dark .saved-place-body p,
 body.dark .auth-card p,
@@ -1251,8 +1312,8 @@ body.dark .planner-summary p {
 body.dark input,
 body.dark select,
 body.dark textarea {
-  background: #111827;
-  border-color: #475569;
+  background: #334155;
+  border: 1px solid #475569;
   color: #ffffff;
 }
 
@@ -1262,15 +1323,30 @@ body.dark textarea::placeholder {
   opacity: 0.78;
 }
 
-body.dark .btn.danger,
+body.dark .btn.secondary.account-logout,
+body.dark .btn.account-logout,
 body.dark .account-logout {
+  background: #991b1b;
+  border: none;
+  color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+body.dark .btn.danger {
   background: #000000;
   border-color: #000000;
   color: #ffffff;
 }
 
-body.dark .btn.danger:hover,
+body.dark .btn.secondary.account-logout:hover,
+body.dark .btn.account-logout:hover,
 body.dark .account-logout:hover {
+  background: #dc2626;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+body.dark .btn.danger:hover {
   background: #dc2626;
   border-color: #dc2626;
   color: #ffffff;

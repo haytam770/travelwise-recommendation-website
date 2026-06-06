@@ -126,12 +126,12 @@ function getCurrentUser() {
 }
 
 function isValidEmail(email) {
-  const match = String(email).match(/^([a-z][a-z0-9]*)@gmail\.com$/i);
+  const match = String(email).match(/^([a-z][a-z0-9]{5,})@gmail\.com$/i);
   if (!match) return false;
+
   const localPart = match[1].toLowerCase();
-  const letterCount = (localPart.match(/[a-z]/g) || []).length;
-  const blockedNames = ["user", "test", "example", "travel", "traveler"];
-  return letterCount >= 3 && !blockedNames.some(name => localPart.startsWith(name));
+
+  return /[a-z]/.test(localPart) && /\d/.test(localPart);
 }
 
 function isValidPassword(password) {
@@ -162,7 +162,7 @@ app.post("/api/signup", async (req, res) => {
     const confirmPassword = String(req.body.confirmPassword || "");
 
     if (fullName.length < 2) return res.status(400).json({ error: "Please enter your full name." });
-    if (!isValidEmail(email)) return res.status(400).json({ error: "Use a Gmail address like haytam123@gmail.com. Use letters and optional numbers only." });
+    if (!isValidEmail(email)) return res.status(400).json({ error: "Use a Gmail address like haytam123@gmail.com. It must start with a letter, have at least 6 characters, and include at least one number before @gmail.com." });
     if (!isValidPassword(password)) return res.status(400).json({ error: "Password must be 8+ characters and include @, a letter, and a number." });
     if (password !== confirmPassword) return res.status(400).json({ error: "Confirm password must match the password." });
 

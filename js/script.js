@@ -518,7 +518,7 @@ function initAuthPage() {
       const message = document.querySelector("#signUpMessage");
 
       if (name.length < 2) return showMessage(message, "Please enter your full name.", "error");
-      if (!isValidSignupEmail(email)) return showMessage(message, "Use a Gmail address like haytam123@gmail.com. Use letters and optional numbers only.", "error");
+      if (!isValidSignupEmail(email)) return showMessage(message, "Use a Gmail address like haytam123@gmail.com. It must start with a letter, have at least 6 characters, and include at least one number before @gmail.com.", "error");
       if (!isValidPassword(password)) return showMessage(message, "Password must be 8+ characters and include @, a letter, and a number.", "error");
       if (password !== confirm) return showMessage(message, "Confirm password must match the password.", "error");
 
@@ -661,6 +661,21 @@ async function handleLogout() {
   updateAccountNav();
   document.querySelectorAll(".global-account-panel-wrap").forEach(panel => panel.remove());
   renderAuthDashboard();
+  const fullName = document.querySelector("#fullName");
+const signUpEmail = document.querySelector("#signUpEmail");
+const signUpPassword = document.querySelector("#signUpPassword");
+const confirmPassword = document.querySelector("#confirmPassword");
+const signUpMessage = document.querySelector("#signUpMessage");
+
+if (fullName) fullName.value = "";
+if (signUpEmail) signUpEmail.value = "";
+if (signUpPassword) signUpPassword.value = "";
+if (confirmPassword) confirmPassword.value = "";
+
+if (signUpMessage) {
+  signUpMessage.textContent = "";
+  signUpMessage.className = "";
+}
   const plannerPanel = document.querySelector("#plannerAccountPanel");
   if (plannerPanel) renderAccountPanel(plannerPanel);
   const savedPlaces = document.querySelector("#savedPlaces");
@@ -742,13 +757,12 @@ function isValidEmail(email) {
 }
 
 function isValidSignupEmail(email) {
-  const match = email.match(/^([a-z][a-z0-9]*)@gmail\.com$/i);
+  const match = email.match(/^([a-z][a-z0-9]{5,})@gmail\.com$/i);
   if (!match) return false;
 
   const localPart = match[1].toLowerCase();
-  const letterCount = (localPart.match(/[a-z]/g) || []).length;
-  const blockedNames = ["user", "test", "example", "travel", "traveler"];
-  return letterCount >= 3 && !blockedNames.some(name => localPart.startsWith(name));
+
+  return /[a-z]/.test(localPart) && /\d/.test(localPart);
 }
 
 function isValidPassword(password) {
